@@ -12,3 +12,6 @@
 
 ***
 ووضعت فيه اتجاهات القاعده 
+
+***
+forward - left - stop - right - backward 
