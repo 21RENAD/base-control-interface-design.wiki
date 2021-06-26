@@ -1,1 +1,17 @@
-Welcome to the base-control-interface-design wiki!
+صمتت واجهه التحكم لتحريك القاعده
+
+***
+
+استخدمت لغة html
+
+***
+وضعت الكود بوسط وسم body
+
+***
+ثم فتحت وسم button 
+
+***
+ووضعت فيه اتجاهات القاعده 
+
+***
+forward - left - stop - right - backward 
